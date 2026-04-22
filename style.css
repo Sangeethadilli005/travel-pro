@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: #1A3A4A;
+    display: flex;
+    color: white;
+    justify-content: space-between;
+    padding: 20px 30px;
+}
+ul{
+    gap: 10px;
+    list-style-type: none;
+    display: flex;
+}    
+.bgimage{
+    background-image: url(travel.jpg);
+    background-size:cover;
+    height: 55vh;
+    position: relative;
+
+}
+button{
+    background-color: #E8A838;
+    color: #2D6A8A;
+    border: none;
+    margin: 0% auto;
+    padding: 5px 10px;
+
+}
+.center{
+    position: absolute;
+    bottom: 20%;
+    left: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+h1{
+    color: black;
+}
+h6{
+    color: white;
+}
+.mid{
+    height: 300px;
+    width: 120%;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+
+.content{
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    background-color: #F0EBE3;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+}
+
+.content-card{
+    flex-shrink: 2;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.photo{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+
+}
+.button{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.end{
+    border-color: antiquewhite;
+    display: flex;
+    flex-direction: column;
+    height: 200px;
+    max-width: 300px;
+    width: 100%;
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    color: #2D6A8A;
+}
+p{
+    color: #2D6A8A;
+}
+
+.tags{
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: #2D6A8A;
+}
+.buttons{
+    padding: 10px;
+
+}
+@media (max-width: 1200px) {
+    .content {
+        flex-direction: column;
+    }
+
+    .end {
+        width: 100%;
+    }
+
+    .mid {
+        width: 100%;
+    }
+
+    .center {
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+    }
+}
